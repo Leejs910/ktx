@@ -1,2 +1,3 @@
 KTX 교육용 키오스크 입니다.
-<img width="890" height="1278" alt="image" src="https://github.com/user-attachments/assets/d86a764d-23c6-4956-bb79-44e57b2bfdb7" />
+<img width="400" height="auto" alt="image" src="https://github.com/user-attachments/assets/fc124f40-82f2-4ed3-98c3-8f979919af77" />
+
